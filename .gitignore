@@ -1,0 +1,4 @@
+# Zig 编译器缓存与构建输出目录
+.zig-cache/
+zig-out/
+zig-pkg/
