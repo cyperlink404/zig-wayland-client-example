@@ -1,0 +1,7 @@
+.{
+    .name = ._02_client_with_xdg,
+    .version = "0.0.1",
+    .minimum_zig_version = "0.17.1",
+    .paths = .{""},
+    .fingerprint = 0x19d38a5ecc5c7129,
+}
